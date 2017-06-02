@@ -16,3 +16,14 @@ bookmark for each user was used for testing and the rest for training).
 
 3. Pokrenuti po nekoliko adekvatnih algoritama za small dataset i probati malo analizirati dobivene rezultate. sto znaci output? metrics definirani:
 
+*     Recall - 
+*     Precision
+*     F1-score
+*     Mean Reciprocal Rank
+*     Mean Average Precision
+*     Normalized Discounted Cummulative Gain
+*     User Coverage
+*     Diversity (in case of resource recommendations)
+*     Serendipity (in case of resource recommendations)
+
+
