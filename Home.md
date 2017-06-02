@@ -22,8 +22,8 @@ bookmark for each user was used for testing and the rest for training).
 * Mean Reciprocal Rank - https://en.wikipedia.org/wiki/Mean_reciprocal_rank
 * Mean Average Precision - https://en.wikipedia.org/wiki/Information_retrieval#Mean_average_precision
 * Normalized Discounted Cummulative Gain - https://en.wikipedia.org/wiki/Discounted_cumulative_gain#Normalized_DCG
-User Coverage - 
-Diversity (in case of resource recommendations) - ne koristim
-Serendipity (in case of resource recommendations) - ne koristim
+* User Coverage -
+* Diversity (in case of resource recommendations) - ne koristim
+* Serendipity (in case of resource recommendations) - ne koristim
 
 
