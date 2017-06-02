@@ -16,15 +16,14 @@ bookmark for each user was used for testing and the rest for training).
 
 3. Pokrenuti po nekoliko adekvatnih algoritama za small dataset i probati malo analizirati dobivene rezultate. sto znaci output? metrics definirani:
 
-     Recall - is the fraction of relevant documents that are retrieved
-     Precision - is the fraction of retrieved documents PRECISION that are relevant
-     F1-score - A single measure that trades off precision versus F MEASURE recall is the F measure,
-which is the weighted harmonic mean of precision and recall
-     Mean Reciprocal Rank - https://en.wikipedia.org/wiki/Mean_reciprocal_rank
-     Mean Average Precision - https://en.wikipedia.org/wiki/Information_retrieval#Mean_average_precision
-     Normalized Discounted Cummulative Gain - https://en.wikipedia.org/wiki/Discounted_cumulative_gain#Normalized_DCG
-     User Coverage - 
-     Diversity (in case of resource recommendations) - ne koristim
-     Serendipity (in case of resource recommendations) - ne koristim
+* Recall - is the fraction of relevant documents that are retrieved
+* Precision - is the fraction of retrieved documents PRECISION that are relevant
+* F1-score - A single measure that trades off precision versus F MEASURE recall is the F measure, which is the weighted harmonic mean of precision and recall
+* Mean Reciprocal Rank - https://en.wikipedia.org/wiki/Mean_reciprocal_rank
+* Mean Average Precision - https://en.wikipedia.org/wiki/Information_retrieval#Mean_average_precision
+* Normalized Discounted Cummulative Gain - https://en.wikipedia.org/wiki/Discounted_cumulative_gain#Normalized_DCG
+User Coverage - 
+Diversity (in case of resource recommendations) - ne koristim
+Serendipity (in case of resource recommendations) - ne koristim
 
 
