@@ -27,4 +27,9 @@ bookmark for each user was used for testing and the rest for training).
 * Diversity (in case of resource recommendations) - ne koristim
 * Serendipity (in case of resource recommendations) - ne koristim
 
+5.6 - pokreni sve ispocetka sa leave-one-out metodom, odaberi to za 5 algoritama ()
+6.6 - napisi apstrakt novi u vezi tag recommendera, engl i hrv
+7.6 - pocni pisat uvod
+8.6 - uvod dokraja
+
 
