@@ -4,6 +4,7 @@ Korisni izvori:
 3) https://github.com/grahamjenson/list_of_recommender_systems
 4) https://github.com/caesar0301/awesome-public-datasets
 5) https://en.wikipedia.org/wiki/Folksonomy
+6) https://github.com/learning-layers/TagRec/blob/sustainOpt/papers/2014wbsc_bll.pdf
 
 Ideja: Koristiti TagRec ( Towards A Standardized Tag Recommender Benchmarking Framework ) za evaluaciju nekih prethodno implementiranih opce poznatih algoritama (zasnovane na suradnji, zasnovane na sadrzaju) te nekih naprednijih aktualnih algoritama unutar TagRec radnog okvira, kao i probati implementirati vlastitu inacicu preporuciteljskog algoritma za koji treba prvo razraditi specifikaciju i odabrati tip. Koristiti ce se jedan od poznatih i vecih javno dostupnih datasetova, moguce je da ce ga se prethodno trebati prilagoditi specificnom formatu koji na ulazu prima TagRec.
 
