@@ -38,4 +38,4 @@ bookmark for each user was used for testing and the rest for training).
 Movielens je wide folksonomy, koristit cemo 10m ratings dataset. Koristit cemo i flickr kao narrow folksonomy za usporedbu.
 
 Flickr dataset ima skoro 5GB (Users 319,686; Tags 1,607,879; Resources 28,153,045; Tag assignments 112,900,000).
-Ograničimo kroz kod na 2% korisnika radi brzine izvodjenja.
+Ograničimo kroz kod na prvih milijun tag assignmenta radi brzine izvodjenja.
