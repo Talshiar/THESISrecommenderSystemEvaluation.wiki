@@ -39,3 +39,5 @@ Movielens je wide folksonomy, koristit cemo 10m ratings dataset. Koristit cemo i
 
 Flickr dataset ima skoro 5GB (Users 319,686; Tags 1,607,879; Resources 28,153,045; Tag assignments 112,900,000).
 Ograničimo kroz kod na prvih milijun tag assignmenta radi brzine izvodjenja.
+
+Nedostaci TagRec frameworka: spor rad sa velikim kolicinama podataka (sve ucitava u memoriju umjesto izvrsavanja u batches, uzima previse memorije, manji bugovi ovisno o koristenim datasetovima zahtijevaju izmjene u source kodu)
