@@ -7,6 +7,8 @@ Korisni izvori:
 6) https://github.com/learning-layers/TagRec/blob/sustainOpt/papers/2014wbsc_bll.pdf
 7) http://vanderwal.net/folksonomy.html
 
+8) Izvor flickr podatke: Plangprasopchok, A.; Lerman, K.; and Getoor, L., Growing a Tree in the Forest: Constructing Folksonomies by Integrating Structured Metadata. 2010. In Proceedings of the International Conference on Knowledge Discovery and Data Mining (KDD), July. (bibtex) Presentation
+
 Ideja: Koristiti TagRec ( Towards A Standardized Tag Recommender Benchmarking Framework ) za evaluaciju nekih prethodno implementiranih opce poznatih algoritama (zasnovane na suradnji, zasnovane na sadrzaju) te nekih naprednijih aktualnih algoritama unutar TagRec radnog okvira, kao i probati implementirati vlastitu inacicu preporuciteljskog algoritma za koji treba prvo razraditi specifikaciju i odabrati tip. Koristiti ce se jedan od poznatih i vecih javno dostupnih datasetova, moguce je da ce ga se prethodno trebati prilagoditi specificnom formatu koji na ulazu prima TagRec.
 
 1. SKinuo MovieLens small dataset (Small: 100,000 ratings and 1,300 tag applications applied to 9,000 movies by 700 users. Last updated 10/2016.), convertao ga u TagRec format, zatim pokrenuo split_8020 za splitanje u training i test datasetove. Prvi koristeni algoritam je bll+c baziran na act-r teoriji (Kowald, ...).
