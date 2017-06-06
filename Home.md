@@ -33,6 +33,6 @@ bookmark for each user was used for testing and the rest for training).
 7.6 - pocni pisat uvod
 8.6 - uvod dokraja
 
-Movielens je wide folksonomy, koristit cemo 10m ratings dataset
+Movielens je wide folksonomy, koristit cemo 10m ratings dataset. Koristit cemo i flickr kao narrow folksonomy za usporedbu.
 
 
