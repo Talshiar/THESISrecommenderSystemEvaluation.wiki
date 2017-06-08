@@ -7,6 +7,7 @@ Korisni izvori:
 6) https://github.com/learning-layers/TagRec/blob/sustainOpt/papers/2014wbsc_bll.pdf
 7) http://vanderwal.net/folksonomy.html
 8) https://www.microsoft.com/en-us/research/publication/automatic-tag-recommendation-algorithms-for-social-recommender-systems/#
+9) folksonomy-based recommender systems http://dl.acm.org/citation.cfm?id=2915824
 
 Izvor flickr podatke: Plangprasopchok, A.; Lerman, K.; and Getoor, L., Growing a Tree in the Forest: Constructing Folksonomies by Integrating Structured Metadata. 2010. In Proceedings of the International Conference on Knowledge Discovery and Data Mining (KDD), July. (bibtex) Presentation
 
