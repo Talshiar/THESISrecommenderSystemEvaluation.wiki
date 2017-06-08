@@ -6,8 +6,9 @@ Korisni izvori:
 5) https://en.wikipedia.org/wiki/Folksonomy
 6) https://github.com/learning-layers/TagRec/blob/sustainOpt/papers/2014wbsc_bll.pdf
 7) http://vanderwal.net/folksonomy.html
+8) https://www.microsoft.com/en-us/research/publication/automatic-tag-recommendation-algorithms-for-social-recommender-systems/#
 
-8) Izvor flickr podatke: Plangprasopchok, A.; Lerman, K.; and Getoor, L., Growing a Tree in the Forest: Constructing Folksonomies by Integrating Structured Metadata. 2010. In Proceedings of the International Conference on Knowledge Discovery and Data Mining (KDD), July. (bibtex) Presentation
+Izvor flickr podatke: Plangprasopchok, A.; Lerman, K.; and Getoor, L., Growing a Tree in the Forest: Constructing Folksonomies by Integrating Structured Metadata. 2010. In Proceedings of the International Conference on Knowledge Discovery and Data Mining (KDD), July. (bibtex) Presentation
 
 Ideja: Koristiti TagRec ( Towards A Standardized Tag Recommender Benchmarking Framework ) za evaluaciju nekih prethodno implementiranih opce poznatih algoritama (zasnovane na suradnji, zasnovane na sadrzaju) te nekih naprednijih aktualnih algoritama unutar TagRec radnog okvira, kao i probati implementirati vlastitu inacicu preporuciteljskog algoritma za koji treba prvo razraditi specifikaciju i odabrati tip. Koristiti ce se jedan od poznatih i vecih javno dostupnih datasetova, moguce je da ce ga se prethodno trebati prilagoditi specificnom formatu koji na ulazu prima TagRec.
 
