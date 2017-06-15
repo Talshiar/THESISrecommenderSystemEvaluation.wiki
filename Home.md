@@ -45,3 +45,10 @@ Nedostaci TagRec frameworka: spor rad sa velikim kolicinama podataka (sve ucitav
 
 Algoritmi koje cemo koristiti: bll_c, cf, fr, mp, mp_u_r, 3LT
 
+
+iz 3LT dokumenta: However, although these time-dependent approaches have shown to outperform
+some of the current state-of-the-art tag recommender algorithms, all of
+them ignore well-established and long standing research from cognitive psychology
+on how humans process information. Therefore, we try to ll this gap by
+investigating tagging mechanisms that aim to mimic peoples' tagging behavior.
+
